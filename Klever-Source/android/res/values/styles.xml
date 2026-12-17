@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="klever_background">#0E1D25</color>
+    <style name="KleverTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#10221C</item>
+        <item name="android:statusBarColor">#10221C</item>
+        <item name="android:navigationBarColor">#10221C</item>
+        <item name="android:colorAccent">#53DB9A</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

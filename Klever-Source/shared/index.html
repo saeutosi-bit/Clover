@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Клевер</title>
+<link rel="icon" href="klever.png">
+<link rel="stylesheet" href="style.css">
+<script src="icons.js" defer></script>
+<script src="themes.js" defer></script>
+<script src="app.js" defer></script>
+<script src="panels.js" defer></script>
+<script src="actions.js" defer></script>
+</head>
+<body>
+<div id="shell">
+  <nav id="rail" aria-label="Боковая панель"></nav>
+  <div id="work">
+    <div id="strip">
+      <div id="tabList" role="tablist"></div>
+      <button class="ic" data-act="new" data-icon="Plus" title="Новая вкладка (Ctrl+T)"></button>
+      <div class="grow"></div>
+      <button class="ic" data-act="tabs" data-icon="ChevronDown" title="Все вкладки"></button>
+    </div>
+    <div id="toolbar">
+      <div id="navigation"></div>
+      <form id="addressForm" autocomplete="off">
+        <span id="status"></span>
+        <input id="address" type="text" inputmode="url" enterkeyhint="go" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Адресная строка" placeholder="Поиск или адрес сайта">
+        <button id="emptyAddress" type="button" class="ic" data-act="erase" data-icon="X" title="Очистить поле"></button>
+        <button id="star" type="button" class="ic" data-act="bookmark" data-icon="Star" title="Добавить в закладки (Ctrl+D)"></button>
+      </form>
+      <div id="tools"></div>
+      <div id="loading"></div>
+    </div>
+    <div id="bookbar" hidden></div>
+    <div id="stage">
+      <div id="wall"></div>
+      <div id="home">
+        <div id="timeBox"><time id="clock"></time><span id="today"></span></div>
+        <div id="center">
+          <h1 id="brand"><img src="klever.png" alt="">Клевер</h1>
+          <form id="searchBox" autocomplete="off">
+            <button type="button" id="engine" data-act="engines" title="Выбрать поисковую систему"></button>
+            <input id="query" type="text" enterkeyhint="search" autocapitalize="off" spellcheck="false" aria-label="Интернет-поиск" placeholder="Поиск или адрес сайта">
+            <button id="go" data-icon="ArrowRight" title="Перейти"></button>
+          </form>
+          <div id="speed"></div>
+        </div>
+        <footer id="bottom">
+          <button class="glass" data-act="shuffle" title="Случайная тема"><span data-icon="Shuffle"></span><span id="themeLabel"></span></button>
+          <button class="glass" data-act="themes" title="Настроить оформление"><span data-icon="SlidersHorizontal"></span>Настроить</button>
+        </footer>
+      </div>
+      <div id="error" hidden></div>
+      <div id="web" hidden></div>
+    </div>
+    <div id="mobilebar"></div>
+  </div>
+</div>
+<div id="shade" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
